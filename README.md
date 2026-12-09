@@ -24,10 +24,11 @@
 ---
 
 ## Необходимые инструменты
-* **[UEFITool](https://github.com)** (`0.28.0` или `NE` с поддержкой замены тела секций)
+* **[UEFITool](https://github.com/longsoft/uefitool)** (`0.28.0` или `NE` с поддержкой замены тела секций)
 * HEX-редактор (**HxD**)
-* **[AMIBCP](https://level1techs.com)** (`5.02.0023` или новее — для открытия скрытых меню в BIOS)
-* **[RU.EFI](https://github.com)** (для проверки и редактирования `IntelSetup` в NVRAM)
+* **[AMIBCP](https://e5450.com/soft/amibcp/)** (`5.02.0023` или новее — для открытия скрытых меню в BIOS)
+* **[RU.EFI](https://github.com/JamesAmiTw/ru-uefi/tree/master)** 5.32.0423 (для проверки и редактирования `IntelSetup` в NVRAM)
+* **[UniversalAMDFormBrowser]([https://github.com](https://github.com/DavidS95/Smokeless_UMAF))** (для проверки и редактирования `IntelRCSetup` в NVRAM)
 * Дизассемблер **IDA Pro (64-bit)** или **Ghidra** (если требуется адаптировать патч под другую модель X99)
 
 ---
