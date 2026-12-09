@@ -28,7 +28,7 @@
 * HEX-редактор (**HxD**)
 * **[AMIBCP](https://e5450.com/soft/amibcp/)** (`5.02.0023` или новее — для открытия скрытых меню в BIOS)
 * **[RU.EFI](https://github.com/JamesAmiTw/ru-uefi/tree/master)** 5.32.0423 (для проверки и редактирования `IntelSetup` в NVRAM)
-* **[UniversalAMDFormBrowser]([https://github.com](https://github.com/DavidS95/Smokeless_UMAF))** (для проверки и редактирования `IntelRCSetup` в NVRAM)
+* **[UniversalAMDFormBrowser](https://github.com/DavidS95/Smokeless_UMAF)** (для проверки и редактирования `IntelRCSetup` в NVRAM)
 * Дизассемблер **IDA Pro (64-bit)** или **Ghidra** (если требуется адаптировать патч под другую модель X99)
 
 ---
